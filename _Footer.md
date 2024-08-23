@@ -1,0 +1,1 @@
+- [AI 시대에 최적화된 팀 만들기… IT 리더가 전하는 ‘고성과 팀 구축법’](https://www.ciokorea.com/news/348051#csidxca6780a86f0b994bbf2dc689cfdfc9e)
